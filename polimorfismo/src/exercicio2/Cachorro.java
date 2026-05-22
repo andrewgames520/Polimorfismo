@@ -1,0 +1,8 @@
+package exercicio2;
+
+public class Cachorro extends Animal {
+
+	void emitirSom() {
+		System.out.println("Auh!Auh!");
+	}
+}
