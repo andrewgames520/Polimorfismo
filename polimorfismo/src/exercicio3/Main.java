@@ -28,12 +28,13 @@ Regras:
     Triangulo: base × altura / 2.
 Objetivo do exercício: praticar o uso de uma classe abstrata como tipo comum para diferentes objetos.*/
     public static void main(String[] args) {
-        FormaGeometrica retangulo = new Retangulo(10., 5.);
-        FormaGeometrica circulo = new Circulo(5.);
-        FormaGeometrica triangulo = new Triangulo(8., 4.);
+        FormaGeometrica[] formas = new FormaGeometrica[3];
+        formas[0] = new Retangulo(10., 5.);
+        formas[1] = new Circulo(5.);
+        formas[2] = new Triangulo(8., 4.);
         //calculo das areas
-        System.out.println(retangulo.calcularArea());
-        System.out.println(triangulo.calcularArea());
-        System.out.println(circulo.calcularArea());
+        for (FormaGeometrica forma : formas) {
+            System.out.printf("Area da forma geometrica: %.2f\n", forma.calcularArea());
+        }
     }
 }
